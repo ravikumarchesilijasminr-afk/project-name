@@ -1,0 +1,149 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  height:100%;
+  overflow-y: auto;
+}
+
+body{
+  background:white;
+}
+
+/* Main Layout */
+.home-container {
+  display: flex;
+  width:100%;
+  height:100vh;
+}
+
+/* Sidebar */
+.sidebar{
+  width:220px;
+  /* min-width:220px; */
+  height:100vh;
+  background:linear-gradient(180deg,#6c63ff,#4f46e5);
+  
+  position: fixed;
+  top: 0;
+  left: 10px;
+  /* color:white;
+  padding:20px; */
+}
+
+.sidebar h2{
+  margin-bottom:40px;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar li{
+  padding:15px 10px;
+  margin-bottom:10px;
+  border-radius:10px;
+}
+
+.sidebar li:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+.sidebar a{
+  color:white;
+  text-decoration:none;
+}
+
+/* Content */
+.content{
+  margin-left: 230px;
+  flex: 1;
+  height:100vh;
+  padding:20px;
+  background: #eaf2ff;
+  overflow-y: auto;
+}
+
+/* Welcome */
+.content h1{
+  background:#eaf2ff;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  margin-bottom:25px;
+}
+
+/* Cards */
+.cards{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  margin-bottom:25px;
+}
+
+.card{
+  flex:1;
+  max-width:250px;
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Popular Courses */
+.content h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* Course Grid */
+.course-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.course-card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.course-card button{
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  background:#6c63ff;
+  color:white;
+  cursor:pointer;
+}
+
+.home-container{
+  display:flex !important;
+  height:100vh;
+  width:100%;
+}
+
+.cards{
+  display:flex !important;
+  flex-direction:row !important;
+}
+
+.course-grid{
+  display:grid !important;
+  grid-template-columns:repeat(3,1fr) !important;
+}
+
+.content{
+  flex:1 !important;
+}
